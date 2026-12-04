@@ -1,0 +1,123 @@
+{
+  "chairman": {
+    "name": "chairman",
+    "x": 659.5,
+    "y": 424.0,
+    "scale": 0.14,
+    "flip_x": false,
+    "emotion": "neutral",
+    "z_index": 2,
+    "crop_bottom": 0.16,
+    "brightness": 0.96
+  },
+  "seller": {
+    "name": "seller",
+    "x": 405.5,
+    "y": 496.5,
+    "scale": 0.12,
+    "flip_x": false,
+    "emotion": "neutral",
+    "z_index": 2,
+    "crop_bottom": 0.14,
+    "brightness": 0.94
+  },
+  "milkmaid": {
+    "name": "milkmaid",
+    "x": 573.0,
+    "y": 495.0,
+    "scale": 0.12,
+    "flip_x": false,
+    "emotion": "neutral",
+    "z_index": 2,
+    "crop_bottom": 0.14,
+    "brightness": 0.94
+  },
+  "postman": {
+    "name": "postman",
+    "x": 706.5,
+    "y": 496.5,
+    "scale": 0.12,
+    "flip_x": true,
+    "emotion": "neutral",
+    "z_index": 2,
+    "crop_bottom": 0.12,
+    "brightness": 0.94
+  },
+  "groom": {
+    "name": "groom",
+    "x": 811.0,
+    "y": 493.0,
+    "scale": 0.12,
+    "flip_x": true,
+    "emotion": "neutral",
+    "z_index": 2,
+    "crop_bottom": 0.22,
+    "brightness": 0.94
+  },
+  "geneticist": {
+    "name": "geneticist",
+    "x": 340.5,
+    "y": 421.5,
+    "scale": 0.14,
+    "flip_x": true,
+    "emotion": "neutral",
+    "z_index": 2,
+    "crop_bottom": 0.2,
+    "brightness": 0.96
+  },
+  "ranger": {
+    "name": "ranger",
+    "x": 767.5,
+    "y": 424.0,
+    "scale": 0.14,
+    "flip_x": false,
+    "emotion": "neutral",
+    "z_index": 4,
+    "crop_bottom": 0.16,
+    "brightness": 1.0
+  },
+  "librarian": {
+    "name": "librarian",
+    "x": 521.5,
+    "y": 424.5,
+    "scale": 0.14,
+    "flip_x": false,
+    "emotion": "neutral",
+    "z_index": 4,
+    "crop_bottom": 0.16,
+    "brightness": 1.0
+  },
+  "mushroomer": {
+    "name": "mushroomer",
+    "x": 874.5,
+    "y": 422.5,
+    "scale": 0.14,
+    "flip_x": false,
+    "emotion": "neutral",
+    "z_index": 4,
+    "crop_bottom": 0.16,
+    "brightness": 1.0
+  },
+  "tractor": {
+    "name": "tractor",
+    "x": 924.5,
+    "y": 508.0,
+    "scale": 0.14,
+    "flip_x": true,
+    "emotion": "neutral",
+    "z_index": 4,
+    "crop_bottom": 0.12,
+    "brightness": 1.0
+  },
+  "paramedic": {
+    "name": "paramedic",
+    "x": 1023.0,
+    "y": 507.5,
+    "scale": 0.14,
+    "flip_x": true,
+    "emotion": "neutral",
+    "z_index": 4,
+    "crop_bottom": 0.12,
+    "brightness": 1.0
+  }
+}

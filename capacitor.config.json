@@ -1,0 +1,12 @@
+{
+  "appId": "com.zarya12.kolobok1986",
+  "appName": "Колобок 86",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#161310"
+  }
+}

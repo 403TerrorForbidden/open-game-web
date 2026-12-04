@@ -1,0 +1,356 @@
+/* Soviet fonts are registered dynamically via registerSovietFonts() in src/game/utils/fonts.ts */
+:root {
+  --bg: #161310;
+  --panel-dark: #1D1814;
+  --paper: #EAE0B8;
+  --paper-dark: #D8C794;
+  --paper-rule: #C6B486;
+  --paper-margin: #B6463C;
+  --folder: #BCA476;
+  --folder-dark: #8C744A;
+  --ink: #1C1611;
+  --ink-soft: #362B20;
+  --stamp-red: #9E221C;
+  --red-dim: #7A201B;
+  --banner-red: #8E1D18;
+  --baize: #24402F;
+  --baize-hover: #2F553E;
+  --gold: #B68934;
+  --shadow: #0D0B09;
+  --bakelite: #221D19;
+  --bakelite-edge: #3A322A;
+  --amber-dial: #E8B254;
+  --vfd-bg: #111C16;
+  --vfd-green: #8AD694;
+  --slate-btn: #2D2722;
+  --slate-hover: #3E362E;
+  --slate-border: #6E5E48;
+
+  --font-poster: 'Russo One', 'PT Sans Narrow', sans-serif;
+  --font-header: 'PT Sans Narrow', 'PT Sans', sans-serif;
+  --font-body: 'PT Serif', Georgia, serif;
+  --font-book: 'Oranienbaum', 'PT Serif', Georgia, serif;
+  --font-mono: 'PT Mono', 'Courier New', monospace;
+  --font-hand: 'Marck Script', cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  background-color: #0e0c0a;
+  color: var(--ink);
+  font-family: var(--font-body);
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.stage-viewport {
+  position: fixed;
+  inset: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 50% 45%, #231d17 0%, #0d0b09 100%);
+  overflow: hidden;
+}
+
+.stage-1280 {
+  position: relative;
+  width: 1280px;
+  height: 720px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background-color: var(--bg);
+  box-shadow: 0 22px 72px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(182, 137, 52, 0.28);
+  transform-origin: center center;
+  will-change: transform;
+}
+
+.font-poster { font-family: var(--font-poster); }
+.font-header { font-family: var(--font-header); font-weight: 700; }
+.font-body { font-family: var(--font-body); }
+.font-book { font-family: var(--font-book); }
+.font-mono { font-family: var(--font-mono); }
+.font-hand { font-family: var(--font-hand); }
+
+/* Lamp vignette */
+.soviet-lamp-bg {
+  background:
+    radial-gradient(ellipse 68% 62% at 50% 42%, rgba(232, 178, 84, 0.14) 0%, rgba(44, 34, 24, 0.45) 48%, rgba(11, 9, 8, 0.96) 100%),
+    #161310;
+}
+
+/* Soviet Paper / Dossier Panels */
+.soviet-paper {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(rgba(140, 116, 74, 0.08) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255, 250, 232, 0.25) 0%, rgba(216, 199, 148, 0.3) 100%);
+  background-size: 16px 16px, 100% 100%;
+  border: 2px solid var(--folder-dark);
+  box-shadow: 4px 5px 16px rgba(13, 11, 9, 0.55);
+  color: var(--ink);
+}
+
+.soviet-paper-ruled {
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      transparent 27px,
+      rgba(198, 180, 134, 0.52) 27px,
+      rgba(198, 180, 134, 0.52) 28px
+    ),
+    linear-gradient(180deg, rgba(255, 250, 232, 0.22) 0%, rgba(216, 199, 148, 0.28) 100%);
+}
+
+.soviet-paper-margin {
+  position: relative;
+}
+
+.soviet-paper-margin::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 34px;
+  width: 1px;
+  background: rgba(182, 70, 60, 0.45);
+  pointer-events: none;
+}
+
+.soviet-titlebar {
+  background: linear-gradient(180deg, #dece9b 0%, #cdb981 100%);
+  border-bottom: 1.5px solid var(--folder-dark);
+}
+
+.soviet-folder {
+  background-color: var(--folder);
+  border: 2px solid var(--folder-dark);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.65);
+}
+
+.soviet-ledger {
+  background: linear-gradient(180deg, #211b16 0%, #171310 100%);
+  border: 1px solid var(--gold);
+  color: var(--paper);
+}
+
+.soviet-baize {
+  background: linear-gradient(180deg, #284634 0%, #1d3527 100%);
+  border: 2px solid var(--gold);
+  color: var(--paper);
+  box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.35), 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+.soviet-bakelite {
+  background: linear-gradient(180deg, #2a241f 0%, #1a1612 100%);
+  border: 2px solid var(--bakelite-edge);
+  box-shadow: inset 0 1px 0 rgba(232, 178, 84, 0.14), 0 14px 40px rgba(0, 0, 0, 0.85);
+}
+
+.soviet-vfd {
+  background-color: var(--vfd-bg);
+  border: 1.5px solid var(--amber-dial);
+  box-shadow: inset 0 0 14px rgba(138, 214, 148, 0.14);
+  color: var(--vfd-green);
+  font-family: var(--font-mono);
+}
+
+/* Buttons */
+.soviet-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  border-radius: 2px;
+  font-family: var(--font-header);
+  font-weight: 700;
+  transition: background-color 0.12s ease, transform 0.08s ease, border-color 0.12s ease, opacity 0.12s ease;
+  text-align: center;
+  line-height: 1.15;
+  padding: 4px 10px;
+}
+
+.soviet-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.soviet-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.soviet-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.soviet-btn-paper {
+  background-color: var(--paper);
+  color: var(--ink);
+  border: 1.5px solid var(--folder-dark);
+}
+.soviet-btn-paper:hover:not(:disabled) {
+  background-color: #f6eed4;
+  border-color: var(--red-dim);
+}
+
+.soviet-btn-paper-dark {
+  background-color: var(--paper-dark);
+  color: var(--ink);
+  border: 1.5px solid var(--folder-dark);
+}
+.soviet-btn-paper-dark:hover:not(:disabled) {
+  background-color: var(--paper);
+}
+
+.soviet-btn-baize {
+  background-color: var(--baize);
+  color: var(--paper);
+  border: 1.5px solid var(--gold);
+}
+.soviet-btn-baize:hover:not(:disabled) {
+  background-color: var(--baize-hover);
+}
+
+.soviet-btn-red {
+  background-color: var(--red-dim);
+  color: var(--paper);
+  border: 1.5px solid var(--gold);
+}
+.soviet-btn-red:hover:not(:disabled) {
+  background-color: var(--stamp-red);
+}
+
+.soviet-btn-bakelite {
+  background-color: var(--bakelite);
+  color: var(--paper);
+  border: 1.5px solid var(--slate-border);
+}
+.soviet-btn-bakelite:hover:not(:disabled) {
+  background-color: var(--slate-hover);
+  border-color: var(--gold);
+}
+
+.soviet-action-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 2px;
+  border: 1px solid rgba(140, 116, 74, 0.55);
+  background: rgba(234, 224, 184, 0.72);
+  color: var(--ink);
+  padding: 5px 9px;
+  text-align: left;
+  transition: background-color 0.1s ease, border-color 0.1s ease;
+}
+
+.soviet-action-item:hover:not(:disabled) {
+  background: rgba(250, 240, 208, 0.96);
+  border-color: var(--red-dim);
+}
+
+.soviet-action-item.selected {
+  background: #f5e6b6;
+  border-color: var(--gold);
+  box-shadow: inset 3px 0 0 var(--red-dim);
+}
+
+.soviet-action-item.danger {
+  color: var(--stamp-red);
+  border-color: rgba(158, 34, 28, 0.5);
+  background: rgba(234, 214, 194, 0.8);
+}
+
+.soviet-action-item.danger:hover:not(:disabled) {
+  background: rgba(158, 34, 28, 0.15);
+  border-color: var(--stamp-red);
+}
+
+.soviet-action-item:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Custom scrollbar inside overlays */
+.soviet-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.soviet-scroll::-webkit-scrollbar-track {
+  background: rgba(140, 116, 74, 0.2);
+}
+.soviet-scroll::-webkit-scrollbar-thumb {
+  background: var(--folder-dark);
+  border-radius: 2px;
+}
+
+/* Animations */
+@keyframes stampSlam {
+  0% {
+    transform: translate(-50%, -50%) scale(2.1) rotate(-14deg);
+    opacity: 0;
+  }
+  25% {
+    transform: translate(-50%, -50%) scale(0.95) rotate(-8deg);
+    opacity: 0.96;
+  }
+  80% {
+    transform: translate(-50%, -50%) scale(1) rotate(-8deg);
+    opacity: 0.92;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.03) rotate(-8deg);
+    opacity: 0;
+  }
+}
+
+.stamp-overlay-anim {
+  animation: stampSlam 1.85s ease-out forwards;
+}
+
+@keyframes muzzleFlashAnim {
+  0% { opacity: 0.9; }
+  100% { opacity: 0; }
+}
+
+.muzzle-flash-anim {
+  animation: muzzleFlashAnim 0.25s ease-out forwards;
+}
+
+@keyframes cameraShake {
+  0%, 100% { transform: translate(0, 0); }
+  20% { transform: translate(-7px, 5px); }
+  40% { transform: translate(6px, -6px); }
+  60% { transform: translate(-5px, -3px); }
+  80% { transform: translate(4px, 4px); }
+}
+
+.camera-shake {
+  animation: cameraShake 0.26s ease-in-out;
+}
